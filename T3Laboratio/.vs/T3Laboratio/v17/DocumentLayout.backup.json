@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\JULIO\\Desktop\\EjerciciosLabt3\\T3Laboratio\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3B1A4972-5483-4137-9762-66B71C0350BB}|T3Laboratio.csproj|c:\\users\\julio\\desktop\\ejercicioslabt3\\t3laboratio\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B1A4972-5483-4137-9762-66B71C0350BB}|T3Laboratio.csproj|solutionrelative:libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3B1A4972-5483-4137-9762-66B71C0350BB}|T3Laboratio.csproj|c:\\users\\julio\\desktop\\ejercicioslabt3\\t3laboratio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B1A4972-5483-4137-9762-66B71C0350BB}|T3Laboratio.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\Users\\JULIO\\Desktop\\EjerciciosLabt3\\T3Laboratio\\Libreria.cs",
+              "RelativeDocumentMoniker": "Libreria.cs",
+              "ToolTip": "C:\\Users\\JULIO\\Desktop\\EjerciciosLabt3\\T3Laboratio\\Libreria.cs",
+              "RelativeToolTip": "Libreria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:53:41.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\JULIO\\Desktop\\EjerciciosLabt3\\T3Laboratio\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\JULIO\\Desktop\\EjerciciosLabt3\\T3Laboratio\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBQAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-09T02:50:01.175Z",
               "EditorCaption": ""
